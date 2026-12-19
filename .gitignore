@@ -1,0 +1,31 @@
+﻿# Ham veri ve indirme listeleri
+raw/
+Bidslab*/
+links.txt
+*.csv
+*.csv.gz
+*.mat
+*.aria2
+*.parquet
+
+# Üretilen raporlar ve grafikler
+outputs/
+figures/
+
+# Python / IDE / sistem artıkları
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+finalize_47.py
+fix_format.py
+kontrol.py
+make_links.py
+update_r1_full.py
+update_r2.py
